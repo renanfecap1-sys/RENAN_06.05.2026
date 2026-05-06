@@ -1,0 +1,3 @@
+﻿Arquivo 3
+Terceiro arquivo criado no repositorio.
+Exercicio pratico de commits no Git.
