@@ -1,0 +1,3 @@
+﻿Arquivo 2
+Segundo arquivo de texto da atividade.
+Conteudo inicial para versionamento local.
