@@ -1,0 +1,3 @@
+﻿Arquivo 4
+Quarto arquivo de texto solicitado.
+Mantem o historico separado por arquivo.
